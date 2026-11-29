@@ -1,0 +1,116 @@
+/* Importing Google fonts */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Default design of the page */
+body {
+  background-color: #f4f6f8;
+  color: #555555;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0px;
+}
+
+/* Headers */
+h1, h2 {
+  color: #1f3a5f;
+  font-family: 'Lora', serif;
+  line-height: 1.2;
+  margin-top: 0px;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+/* Links */
+a {
+  color: #2e6fdb;
+  text-decoration: none;
+}
+
+/* Container centered in the page */
+.container {
+  margin: 40px auto;
+  width: 700px;
+}
+
+/* White cards */
+.card-white {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 30px;
+}
+
+.card-white:hover {
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Reusable designs */
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.btn-blue {
+  background-color: #2e6fdb;
+  border-radius: 5px;
+  color: white;
+  display: inline-block;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #1f56b3;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0px 20px;
+}
+
+/* Specific design of the profile picture */
+#profile-picture {
+  height: 150px;
+  object-fit: cover;
+  width: 150px;
+}
+
+/* Responsive container, from the least specific condition to the most specific */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+
+  .list-inline > li {
+    display: block;
+    padding: 10px 0px;
+  }
+}
