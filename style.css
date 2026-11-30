@@ -91,11 +91,8 @@ a:hover {
   padding: 0px 20px;
 }
 
-.list-inline i {
-  font-size: 34px;
-}
-
 .list-inline a {
+  font-size: 34px;
   transition: color 0.3s ease;
 }
 
