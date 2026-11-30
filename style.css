@@ -90,6 +90,10 @@ a:hover {
   padding: 0px 20px;
 }
 
+.list-inline i {
+  font-size: 34px;
+}
+
 /* Specific design of the profile picture */
 #profile-picture {
   height: 150px;
