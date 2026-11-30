@@ -95,6 +95,14 @@ a:hover {
   font-size: 34px;
 }
 
+.list-inline a {
+  transition: color 0.3s ease;
+}
+
+.list-inline a:hover {
+  color: #e4572e;
+}
+
 /* Specific design of the profile picture */
 #profile-picture {
   height: 150px;
