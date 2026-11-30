@@ -78,6 +78,7 @@ a:hover {
 
 .btn-blue:hover {
   background-color: #1f56b3;
+  color: white;
 }
 
 .list-inline {
