@@ -1,5 +1,5 @@
 /* Importing Google fonts */
-@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+@import url("https://fonts.googleapis.com/css?family=Raleway:400,600|Roboto:300,400,700");
 
 /* Default design of the page */
 body {
@@ -14,7 +14,9 @@ body {
 /* Headers */
 h1, h2 {
   color: #1f3a5f;
-  font-family: 'Lora', serif;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
   line-height: 1.2;
   margin-top: 0px;
 }
